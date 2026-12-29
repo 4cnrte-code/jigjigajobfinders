@@ -1,15 +1,15 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="so">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JigjigaJobFinders | Shaqooyinka Jigjiga, Itoobiya & Soomaaliya</title>
+    <meta name="google-site-verification" content="GZnHX16v1" />
     <script src="https://tailwindcss.com"></script>
     <script src="https://jsdelivr.net"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans">
 
-    <!-- Navbar -->
     <header class="bg-emerald-800 text-white shadow-md sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center">
             <div>
@@ -25,16 +25,14 @@
         </div>
     </header>
 
-    <!-- Hero & Search -->
     <section class="bg-emerald-900 text-white py-10 px-4">
         <div class="max-w-4xl mx-auto text-center">
             <h2 class="text-3xl md:text-4xl font-extrabold mb-3">Hel Shaqadaada Riyada ee Geeska Afrika</h2>
             <p class="text-emerald-100 mb-6">Shaqooyin la hubiyay oo maalin walba laga soo ururiyo Jigjiga, Deegaanka Soomaalida, Itoobiya, Soomaaliya, NGOs & UN.</p>
-            <input type="text" id="searchInput" onkeyup="filterJobs()" placeholder="Raadi shaqo, hay'ad, ama magaalo (tusaale: Jigjiga, Accountant, Nurse, NGO)..." class="w-full max-w-2xl px-4 py-3 rounded-lg text-slate-900 shadow-lg focus:outline-none">
+            <input type="text" id="searchInput" onkeyup="filterJobs()" placeholder="Raadi shaqo, hayad, ama magaalo (tusaale: Jigjiga, Accountant, Nurse, NGO)..." class="w-full max-w-2xl px-4 py-3 rounded-lg text-slate-900 shadow-lg focus:outline-none">
         </div>
     </section>
 
-    <!-- Category Filters (Dashboard Tabs) -->
     <section id="jobs-section" class="max-w-6xl mx-auto px-4 py-6">
         <div class="flex flex-wrap gap-2 mb-6" id="categoryButtons">
             <button onclick="setCategory('ALL')" class="cat-btn bg-emerald-700 text-white px-3 py-1.5 rounded-full text-sm font-semibold">Dhammaan (All)</button>
@@ -49,7 +47,6 @@
             <button onclick="setCategory('Remote')" class="cat-btn bg-white border px-3 py-1.5 rounded-full text-sm hover:bg-emerald-50">💻 Remote Jobs</button>
         </div>
 
-        <!-- Sponsored Ad Banner -->
         <div id="sponsoredBox" class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg mb-6 shadow-sm flex flex-wrap justify-between items-center">
             <div>
                 <span class="text-xs font-bold uppercase bg-amber-200 text-amber-900 px-2 py-0.5 rounded">Sponsored Ad</span>
@@ -58,13 +55,11 @@
             <a id="adLink" href="#advertise" class="mt-2 md:mt-0 bg-amber-500 text-slate-900 px-4 py-2 rounded font-bold text-sm hover:bg-amber-400">Nala Soo Xiriir</a>
         </div>
 
-        <!-- Jobs Container -->
         <div id="jobsList" class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <p class="text-slate-500">⏳ Soo dejinaya shaqooyinkii u dambeeyay...</p>
         </div>
     </section>
 
-    <!-- Monetization Sections: CV Service & Advertise -->
     <section id="cv-service" class="bg-white border-t py-12 px-4 mt-10">
         <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
             <div class="bg-emerald-50 p-6 rounded-xl border border-emerald-200">
@@ -80,31 +75,29 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer id="contact" class="bg-slate-900 text-slate-300 py-8 px-4 text-center text-sm">
         <p class="font-bold text-white text-base mb-1">JigjigaJobFinders — Powered by ANOSMAN Multi-Agent System</p>
-        <p>📍 Jigjiga, Somali Regional State, Ethiopia | 📞 WhatsApp/Tel: 251 918698325</p>
-        <p class="text-xs text-slate-500 mt-3">© 2026 JigjigaJobFinders. Dhammaan xuquuqda shaqooyinku waxay u dhawran yihiin hay'adaha iska leh.</p>
+        <p>📍 Jigjiga, Somali Regional State, Ethiopia | 📞 WhatsApp: +251918698325</p>
+        <p class="text-xs text-slate-500 mt-3">© 2026 JigjigaJobFinders. Dhammaan xuquuqda shaqooyinku waxay u dhawran yihiin hayadaha iska leh.</p>
     </footer>
 
     <script>
-        const SUPABASE_URL = "https://bbpivyivuwxtyepkpqks.supabase.co";
-        const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJicGl2eWl2dXd4dHllcGtwcWtzIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc5ODAyNjI4OSwiZXhwIjoyMTEzNjAyMjg5fQ.ImaGPgPOoRubfeow6c71cGM8FVpg3zzt4_Xro-YFXeM";
+        const SUPABASE_URL = "https://supabase.co";
+        const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJicGl2eWl2dXd4dHllcGtwcWtzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgwMjYyODksImV4cCI6MjExMzYwMjI4OX0.gES26euReKHq89WOmhuHxLHELscoKG7Hfc_pSNedwhE";
+        const WA_NUMBER = "251918698325";
         const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
         let allJobs = [];
         let currentCategory = 'ALL';
 
         async function loadData() {
-            // Load Published Jobs
             const { data: jobs } = await db.from('public_jobs').select('*').eq('status', 'PUBLISHED').order('is_featured', { ascending: false }).order('created_at', { ascending: false });
             allJobs = jobs || [];
             renderJobs();
 
-            // Load Active Sponsored Ad
             const { data: ads } = await db.from('sponsored_ads').select('*').eq('is_active', true).limit(1);
             if (ads && ads.length > 0) {
-                document.getElementById('adText').innerText = `${ads[0].sponsor_name}: ${ads[0].ad_text}`;
+                document.getElementById('adText').innerText = ads[0].sponsor_name + ": " + ads[0].ad_text;
                 document.getElementById('adLink').href = ads[0].contact_link;
             }
         }
@@ -128,7 +121,7 @@
             });
 
             if (filtered.length === 0) {
-                container.innerHTML = `<p class="text-slate-500 col-span-2">Ma jiraan shaqooyin qaybtan ku jira hadda. Dib u soo booqo dhowaan!</p>`;
+                container.innerHTML = '<p class="text-slate-500 col-span-2">Ma jiraan shaqooyin qaybtan ku jira hadda. Dib u soo booqo dhowaan!</p>';
                 return;
             }
 
@@ -149,7 +142,7 @@
                         <a href="${job.original_url}" target="_blank" class="block w-full text-center bg-emerald-700 text-white py-2 rounded-lg font-bold text-sm hover:bg-emerald-800 mb-2">🔗 Codso Hadda (Official Link)</a>
                         <div class="bg-amber-50 p-2.5 rounded text-xs text-slate-700 flex justify-between items-center">
                             <span>Haddii aad u baahan tahay CV casri ah ama Cover Letter:</span>
-                            <a href="https://wa.me{encodeURIComponent(job.title)}" target="_blank" class="font-bold text-emerald-800 underline ml-1">Nagala soo xiriir</a>
+                            <a href="https://wa.me{WA_NUMBER}?text=Waxaan%20rabaa%20CV%20ku%20habboon%20shaqada:%20${encodeURIComponent(job.title)}" target="_blank" class="font-bold text-emerald-800 underline ml-1">Nagala soo xiriir</a>
                         </div>
                     </div>
                 </div>
